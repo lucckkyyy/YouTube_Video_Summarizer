@@ -74,4 +74,4 @@ This project taught me that the best tools are often the simplest ones. By combi
 
 ---
 
-*Author: Aryan Rajguru | [Portfolio](https://aryanrajguru.com) | [LinkedIn](https://linkedin.com/in/aryanrajguru)*
+*Author: Aryan Rajguru*
